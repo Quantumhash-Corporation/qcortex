@@ -1,5 +1,5 @@
 {
-  "originHash" : "547529fd991fad485d459d052f83f2e9bc31356b7f2a054084797c3af595526c",
+  "originHash" : "e6b134389f45571082a21fde5d24d1ba294a25f056dd55a4eb2b2a99de46a7ac",
   "pins" : [
     {
       "identity" : "axorcist",
@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swiftlang/swift-subprocess.git",
       "state" : {
-        "revision" : "ba5888ad7758cbcbe7abebac37860b1652af2d9c",
-        "version" : "0.3.0"
+        "revision" : "dda3085728cb1601941269d1a0c152718ea98715",
+        "version" : "1.0.3"
       }
     },
     {
